@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>screenplay-md · Write the scene in plain text, get a correctly formatted screenplay.</title>
+<meta name="description" content="Write the scene in plain text, get a correctly formatted screenplay. An open-source agent skill and zero-dependency Node CLI: Fountain in, industry-format pages out.">
+<link rel="canonical" href="https://isatimur.github.io/screenplay-md/">
+<meta name="theme-color" content="#f3efe6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="screenplay-md">
+<meta property="og:description" content="Write the scene in plain text, get a correctly formatted screenplay.">
+<meta property="og:url" content="https://isatimur.github.io/screenplay-md/">
+<meta property="og:image" content="https://isatimur.github.io/screenplay-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="screenplay-md: Write the scene. We do the margins. A title page and a formatted script page on a black background.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/CourierPrime-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top top-light">
+  <nav class="wrap topbar" aria-label="Sections">
+    <a class="brand" href="./">screenplay-md</a>
+    <ul class="nav">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#formats">Layouts</a></li>
+      <li><a href="#themes">Themes</a></li>
+      <li><a href="#install">Install</a></li>
+      <li><a href="https://github.com/isatimur/screenplay-md">GitHub</a></li>
+      <li><a class="nav-btn" href="#install">Get started</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Write the scene. <span>We do the margins<i class="dot"></i></span></h1>
+        <p class="lede">Write the scene in plain text, get a correctly formatted screenplay.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-line" href="https://github.com/isatimur/screenplay-md">View on GitHub</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <a class="sheet sheet-back" href="examples/the-last-ferry.html"><img src="shots/hero-title.jpg" width="1224" height="1584" alt="The title page of the example script: THE LAST FERRY, underlined and centred, Written by Marta Ellison, contact lines at the foot"></a>
+        <a class="sheet sheet-front" href="examples/the-last-ferry.html"><img src="shots/hero-page.jpg" width="1224" height="1584" alt="Page 3 of the example script in Courier Prime: numbered scene headings, action, character names, dialogue, a (CONT'D) and a transition"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="paper" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="slug">INT. YOUR EDITOR - DAY</p>
+      <h2 id="how-title">How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Write the scene</h3>
+          <p>Type it as plain text, or tell your coding agent the scene. The format is Fountain: a name in capitals, the speech under it.</p>
+        </li>
+        <li>
+          <h3>The engine sets the page</h3>
+          <p>It checks the text, wraps every line to its column, and breaks the pages by the standard rules.</p>
+        </li>
+        <li>
+          <h3>Print it</h3>
+          <p>You get one HTML file. Open it, print it, or save it as PDF. It looks the same on every machine.</p>
+        </li>
+      </ol>
+      <div class="before-after">
+        <figure class="source">
+          <figcaption>You write</figcaption>
+<pre><code>EXT. HARROW POINT FERRY SLIP - DUSK
+
+Grey water. A small car ferry, the
+*Kestrel*, rocks against its ramp.
+
+NELL
+(to herself)
+Six on the dot. Nobody. Lovely.
+
+TOBY
+Wait! Please. One more.
+
+NELL
+Chain's across.</code></pre>
+        </figure>
+        <figure class="result">
+          <figcaption>You get</figcaption>
+          <a href="examples/the-last-ferry.html"><img src="shots/format-screenplay.jpg" width="1224" height="1584" loading="lazy" alt="Page 2 of the example script: dialogue at the standard indents, a long speech that ends the page with (MORE)"></a>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="rules" aria-labelledby="rules-title">
+    <div class="wrap">
+      <p class="slug">INT. THE PAGE - CONTINUOUS</p>
+      <h2 id="rules-title">The rules it keeps</h2>
+      <ul class="facts">
+        <li><b>Courier Prime, 12 point.</b> The font is inside the file, under its open licence. Ten characters to the inch, six lines to the inch.</li>
+        <li><b>Standard margins and indents.</b> Action at 1.5 inches, dialogue at 2.5, names at 3.7. US Letter and A4.</li>
+        <li><b>(MORE) and (CONT'D).</b> A speech breaks only at the end of a sentence, and the name returns on the next page.</li>
+        <li><b>No orphans.</b> A scene heading never sits at the foot of a page. A name never stands alone.</li>
+        <li><b>Dual dialogue.</b> Two speeches side by side, kept together on one page.</li>
+        <li><b>Scene numbers.</b> In both margins, when you ask for a shooting script.</li>
+        <li><b>Notes stay private.</b> Sections, synopses and notes never print in the screenplay.</li>
+        <li><b>Any script.</b> Hebrew and Arabic pages mirror. Cyrillic, Japanese and accented names keep their columns.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="formats" class="paper" aria-labelledby="formats-title">
+    <div class="wrap">
+      <p class="slug">INT. THREE ROOMS - LATER</p>
+      <h2 id="formats-title">Three layouts from one file</h2>
+      <p class="section-lede">Every image on this page is real output from the engine. Open one to see the page itself.</p>
+      <div class="formats">
+        <figure>
+          <a href="examples/the-last-ferry.html"><img src="shots/hero-page.jpg" width="1224" height="1584" loading="lazy" alt="Screenplay layout: bold scene headings with scene numbers in both margins, dialogue in a narrow centre column, the page number top right"></a>
+          <figcaption><b>screenplay</b> The industry format for film and television.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/two-chairs.html"><img src="shots/format-stageplay.jpg" width="1224" height="1584" loading="lazy" alt="Stage play layout: ACT ONE and SCENE 1 centred and underlined, stage directions indented in brackets, dialogue across the full width"></a>
+          <figcaption><b>stageplay</b> A manuscript for the theatre, with acts and stage directions.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/signal-box.html"><img src="shots/format-reading.jpg" width="1350" height="1748" loading="lazy" alt="Reading copy: a flowing page with a large serif title, scene headings as headlines and character names in small blue capitals"></a>
+          <figcaption><b>reading</b> A flowing copy for phones and laptops, with your outline.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="slug">INT. THE COVER - NIGHT</p>
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">A theme styles the title page, the reading copy and the screen view. The script pages keep the industry format in every theme.</p>
+      <div class="themes">
+        <figure>
+          <div class="pair">
+            <a href="examples/the-last-ferry.html"><img src="shots/premiere-title.jpg" width="1224" height="1584" loading="lazy" alt="Premiere title page: the plain industry title page in Courier Prime on off-white paper"></a>
+            <a href="examples/the-last-ferry-reading-premiere.html"><img src="shots/premiere-reading.jpg" width="1350" height="1748" loading="lazy" alt="Premiere reading copy: off-white typewriter text on black with a red rule under the title"></a>
+          </div>
+          <figcaption><b>premiere</b> The industry title page. Black, off-white and cinema red.</figcaption>
+        </figure>
+        <figure>
+          <div class="pair">
+            <a href="examples/the-last-ferry-noir.html"><img src="shots/noir-title.jpg" width="1224" height="1584" loading="lazy" alt="Noir title page: a black block with a tall white condensed title and an amber bar"></a>
+            <a href="examples/the-last-ferry-reading-noir.html"><img src="shots/noir-reading.jpg" width="1350" height="1748" loading="lazy" alt="Noir reading copy: a very large condensed title on charcoal, amber scene headings"></a>
+          </div>
+          <figcaption><b>noir</b> A poster block, a condensed headline and one amber line.</figcaption>
+        </figure>
+        <figure>
+          <div class="pair">
+            <a href="examples/the-last-ferry-marquee.html"><img src="shots/marquee-title.jpg" width="1224" height="1584" loading="lazy" alt="Marquee title page: a gold sunburst over an art deco title in navy, rows of gold bulbs and a double frame on cream"></a>
+            <a href="examples/the-last-ferry-reading-marquee.html"><img src="shots/marquee-reading.jpg" width="1350" height="1748" loading="lazy" alt="Marquee reading copy: a gold art deco title on navy, serif text in cream"></a>
+          </div>
+          <figcaption><b>marquee</b> Art deco picture house in navy and gold.</figcaption>
+        </figure>
+        <figure>
+          <div class="pair">
+            <a href="examples/the-last-ferry-playbill.html"><img src="shots/playbill-title.jpg" width="1224" height="1584" loading="lazy" alt="Playbill title page: a green band, a heavy black didone title, three brass stars and Caslon credits on ivory"></a>
+            <a href="examples/the-last-ferry-reading-playbill.html"><img src="shots/playbill-reading.jpg" width="1350" height="1748" loading="lazy" alt="Playbill reading copy: a heavy serif title on ivory, green italic scene headings"></a>
+          </div>
+          <figcaption><b>playbill</b> A theatre programme with a heavy didone title.</figcaption>
+        </figure>
+        <figure>
+          <div class="pair">
+            <a href="examples/the-last-ferry-daylight.html"><img src="shots/daylight-title.jpg" width="1224" height="1584" loading="lazy" alt="Daylight title page: a large light serif title low on a white page, a blue circle in the top corner"></a>
+            <a href="examples/the-last-ferry-reading-daylight.html"><img src="shots/daylight-reading.jpg" width="1350" height="1748" loading="lazy" alt="Daylight reading copy: a large serif title on white, sans text, character names in blue"></a>
+          </div>
+          <figcaption><b>daylight</b> A festival one-sheet with a blue sun.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="paper" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="slug">INT. YOUR TERMINAL - MOMENTS LATER</p>
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/screenplay-md
+/plugin install screenplay-md@screenplay-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/screenplay-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/screenplay-md render script.fountain --out script.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Then ask your agent: “Format this scene as a screenplay.”</p>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="slug">EXT. THE EXAMPLES - DAY</p>
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Six short original scenes with invented people. Each one is a Fountain file in the repository.</p>
+      <ul class="examples">
+        <li><a href="examples/the-last-ferry.html"><b>The Last Ferry</b><span>Screenplay · premiere · scene numbers, a speech across a page break, dual dialogue</span></a></li>
+        <li><a href="examples/night-desk.html"><b>Night Desk</b><span>Screenplay · noir · A4, numbered scenes, a source line</span></a></li>
+        <li><a href="examples/two-chairs.html"><b>Two Chairs</b><span>Stage play · playbill · acts, scenes and stage directions</span></a></li>
+        <li><a href="examples/paper-moon-revue.html"><b>The Paper Moon Revue</b><span>Screenplay · marquee · lyrics and a montage</span></a></li>
+        <li><a href="examples/signal-box.html"><b>Signal Box</b><span>Reading copy · daylight · sections and synopses as an outline</span></a></li>
+        <li><a href="examples/long-distance.html"><b>Long Distance</b><span>Screenplay · premiere · Russian, Japanese and accented names</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">screenplay-md</p>
+    <p>Open source under the MIT licence. Courier Prime is under the SIL Open Font License. <a href="https://github.com/isatimur/screenplay-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

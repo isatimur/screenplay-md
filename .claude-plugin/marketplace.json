@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "screenplay-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Write the scene in plain text, get a correctly formatted screenplay. Install via /plugin marketplace add isatimur/screenplay-md or npx skills add isatimur/screenplay-md.",
+  "plugins": [
+    {
+      "name": "screenplay-md",
+      "source": "./",
+      "description": "screenplay-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/screenplay-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

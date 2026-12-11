@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>screenplay-md</title>
+  <rect width="64" height="64" rx="12" fill="#0b0b0b"/>
+  <rect x="15" y="9" width="34" height="46" rx="1.5" fill="#ece7dc"/>
+  <path d="M21 19h14" stroke="#171614" stroke-width="3.2"/>
+  <path d="M21 27h22M21 49h22" stroke="#171614" stroke-width="2.2"/>
+  <path d="M27 35h10M25 41h14" stroke="#171614" stroke-width="2.2"/>
+  <rect x="21" y="13.5" width="9" height="2.6" fill="#b3261e"/>
+</svg>

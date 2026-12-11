@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>screenplay-md social preview</title>
+<style>
+  @font-face { font-family: "Courier Prime"; font-weight: 400; src: url(../../site/fonts/CourierPrime-Regular.woff2) format("woff2"); }
+  @font-face { font-family: "Courier Prime"; font-weight: 700; src: url(../../site/fonts/CourierPrime-Bold.woff2) format("woff2"); }
+  @font-face { font-family: "Anton"; font-weight: 400; src: url(../../site/fonts/Anton-Regular.woff2) format("woff2"); }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #f4f0e7; color: #120f0e; font-family: "Courier Prime", "Courier New", monospace; position: relative; }
+  .wedge { position: absolute; inset: 0; background: radial-gradient(120% 90% at 70% 40%, #b8141a 0%, #8c0b10 70%, #6e070c 100%); clip-path: polygon(50% 100%, 100% 22%, 100% 100%); }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 700px; display: flex; flex-direction: column; justify-content: center; }
+  .name { font-weight: 700; font-size: 30px; line-height: 1; letter-spacing: -.03em; }
+  h1 { font-family: "Anton", Impact, sans-serif; font-weight: 400; text-transform: uppercase; font-size: 78px; line-height: 1; margin-top: 44px; white-space: nowrap; }
+  h1 i { display: inline-block; width: 12px; height: 12px; background: #b3261e; margin-left: 4px; }
+  p { font-size: 25px; line-height: 1.36; margin-top: 28px; max-width: 520px; letter-spacing: -.01em; }
+  .tags { font-weight: 700; font-size: 19px; display: flex; gap: 14px; margin-top: 36px; }
+  .tags span { border: 2px solid #120f0e; padding: 9px 14px 7px; border-radius: 5px; }
+  .tags span:first-child { background: #b3261e; border-color: #b3261e; color: #fbeee9; }
+  .sheet { position: absolute; width: 360px; box-shadow: 0 1px 1px rgba(0,0,0,.35), -8px 22px 40px rgba(40,5,5,.45), 0 50px 80px rgba(40,5,5,.35); }
+  .back { left: 930px; top: 70px; transform: rotate(4deg); }
+  .front { left: 850px; top: 130px; transform: rotate(-4.2deg); }
+</style>
+</head>
+<body>
+  <div class="wedge"></div>
+  <div class="copy">
+    <div class="name">screenplay-md</div>
+    <h1>Write the scene.<br>We do the margins<i></i></h1>
+    <p>Plain text in. A correctly formatted screenplay out.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <img class="sheet back" src="../../site/shots/hero-title.jpg" alt="">
+  <img class="sheet front" src="../../site/shots/hero-page.jpg" alt="">
+</body>
+</html>

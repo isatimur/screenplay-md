@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/screenplay-md/main/schema/screenplay-md.schema.json",
+  "title": "Screenplay title page",
+  "description": "The keys screenplay-md reads from the title page of a Fountain script. In the script they are plain \"Key: value\" lines at the top of the file, before the first blank line. Keys are not case sensitive. This schema shows the same keys as a JSON object, in lower case.",
+  "type": "object",
+  "additionalProperties": { "type": "string", "description": "Other keys are allowed. They are not printed, and validate warns about them." },
+  "properties": {
+    "title": { "type": "string", "description": "The title. Without it the script prints with no title page." },
+    "credit": { "type": "string", "default": "Written by", "description": "The line above the author, such as \"Written by\" or \"Screenplay by\"." },
+    "author": { "type": "string", "description": "One author per line. \"Authors\" works too." },
+    "source": { "type": "string", "description": "A source line, such as \"Based on the novel by ...\"." },
+    "draft date": { "type": "string", "description": "The draft and its date, printed at the foot of the title page." },
+    "revision": { "type": "string", "description": "A revision label, printed under the draft date." },
+    "contact": { "type": "string", "description": "Contact lines, printed at the foot of the title page. Indent each line under the key." },
+    "copyright": { "type": "string", "description": "A copyright line." },
+    "notes": { "type": "string", "description": "A short note for the reader, printed at the foot of the title page." },
+    "format": { "enum": ["screenplay", "stageplay", "reading"], "default": "screenplay", "description": "The layout: industry screenplay pages, stage-play pages, or a flowing reading copy for screens." },
+    "theme": { "enum": ["premiere", "noir", "marquee", "playbill", "daylight"], "default": "premiere", "description": "Styles the title page, the reading copy and the screen view. Script pages keep the industry format." },
+    "paper": { "enum": ["letter", "a4"], "default": "letter" },
+    "scene numbers": { "enum": ["on", "off"], "description": "Number the scenes in both margins. Default: on when a scene heading carries a #number#." },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag. Arabic, Hebrew, Persian and Urdu set the pages right to left."
+    }
+  }
+}

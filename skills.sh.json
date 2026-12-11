@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Screenplay",
+      "description": "Write the scene in plain text, get a correctly formatted screenplay.",
+      "skills": ["screenplay-md"]
+    }
+  ]
+}

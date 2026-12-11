@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "screenplay-md",
+  "displayName": "Screenplay",
+  "version": "0.1.0",
+  "description": "Write the scene in plain text, get a correctly formatted screenplay. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/screenplay-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/screenplay-md/",
+  "repository": "https://github.com/isatimur/screenplay-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}
