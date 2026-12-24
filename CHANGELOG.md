@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Fixed
+
+- The README described the note-card template this project started from. It now describes the screenplay formats, themes and commands, and its images exist.
+
+### Added
+
+- Tests that check every link in the docs and the theme names.
+
 ## [0.1.0] - 2026-12-02
 
 First release.
